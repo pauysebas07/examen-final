@@ -1,0 +1,154 @@
+/* General */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #63c480af;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  .dashboard {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    width: 90%;
+    max-width: 1100px;
+  }
+  
+  /* Profile */
+  .profile {
+    background: #001e20;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .profile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.4);
+  }
+  
+  .profile-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .profile-card .avatar {
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+  }
+  
+  .profile-card p {
+    color: #aaa;
+    margin: 0;
+  }
+  
+  .profile-card h2 {
+    margin: 5px 0 0;
+    font-size: 1.5rem;
+  }
+  
+  .timeframes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .timeframes button {
+    background: none;
+    border: none;
+    color: #bbb;
+    font-size: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: color 0.3s, transform 0.3s;
+  }
+  
+  .timeframes button.active,
+  .timeframes button:hover {
+    color: #fff;
+    transform: translateX(5px);
+  }
+  
+  /* Cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  
+  .card {
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.5);
+  }
+  
+  .card-header {
+    height: 50px;
+    width: 100%;
+  }
+  
+  /* Card content */
+  .card-content {
+    background: #1f1f1f;
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+  }
+  
+  .card h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+  
+  .hours-box {
+    background: rgba(255,255,255,0.1);
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    text-align: center;
+    transition: background 0.3s;
+  }
+  
+  .hours-box:hover {
+    background: rgba(255,255,255,0.2);
+  }
+  
+  .hours {
+    font-size: 2rem;
+    margin: 0;
+  }
+  
+  .last-week {
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+  
+  /* Colors for each card */
+  .work .card-header { background: #FF6F61; }
+  .play .card-header { background: #42A5F5; }
+  .study .card-header { background: #9C27B0; }
+  .exercise .card-header { background: #66BB6A; }
+  .social .card-header { background: #FFA726; }
+  .selfcare .card-header { background: #26C6DA; }
+  
+  
+  
